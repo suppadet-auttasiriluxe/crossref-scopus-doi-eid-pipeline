@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Publication Excel datasets & outputs
+*.xlsx
+*.xls
+*.csv
+data/
+output/
+
+# IDE & OS artifacts
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
